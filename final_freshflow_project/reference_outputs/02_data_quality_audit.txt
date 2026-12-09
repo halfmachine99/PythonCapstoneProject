@@ -1,0 +1,1 @@
+DATA QUALITY AUDIT\nRows: 5000\nRows with at least one flag: 52\nduplicate_id: 5\nmissing_price: 4\nmissing_cost: 4\nmissing_rating: 20\nbad_id: 0\nbad_day: 0\nbad_outlet: 2\nbad_product: 0\nbad_category: 0\ncategory_mismatch: 4\nbad_quantity: 4\nbad_price: 6\nbad_cost: 6\nbad_discount: 2\nbad_stock: 0\nbad_payment: 0\nbad_rating: 3\nmissing_any: 28
